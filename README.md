@@ -152,15 +152,6 @@ Também apresenta mensagens quando:
 - O código aguarda cinco segundos após acionar a exportação, mas não verifica explicitamente se o arquivo foi baixado completamente.
 - O diretório de download não é configurado diretamente pelo script; depende das configurações do navegador.
 
-## Segurança e privacidade
-
-Este projeto acessa informações funcionais e documentos internos.
-
-- Não publique senhas ou credenciais.
-- Não disponibilize matrículas reais de funcionários.
-- Não publique fichas de EPI ou documentos internos.
-- Utilize dados fictícios em testes.
-- Mantenha o acesso ao sistema restrito a usuários autorizados.
 
 ---
 
